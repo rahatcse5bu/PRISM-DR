@@ -1,0 +1,1 @@
+{"E1_ben_coral": {"params_M": 10.3, "infer_ms_per_image": 6.6}, "E1L_ben_coral_lesaux": {"params_M": 11.08, "infer_ms_per_image": 6.5}, "P3_prism_norender": {"params_M": 22.87, "infer_ms_per_image": 13.8}, "P2b_prism_cbm_norender": {"params_M": 22.87, "infer_ms_per_image": 13.7}, "P1_prism_full": {"params_M": 22.87, "infer_ms_per_image": 17.4}}

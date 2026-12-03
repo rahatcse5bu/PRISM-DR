@@ -1,0 +1,7 @@
+Set,Role,Images,Grade 0,1,2,3,4
+APTOS-2019 train,training,2931,,,,,
+APTOS-2019 val,"model selection, thresholds",731,356,68,204,35,68
+IDRiD segmentation,lesion masks (54 train / 27 held-out),81,,,,,
+Messidor-2,unseen test,1744,1017,270,347,75,35
+DDR (stratified sample),unseen test,3001,1501,151,1073,57,219
+EyePACS-2015 (stratified sample),unseen test,3000,2204,209,452,75,60

@@ -1,0 +1,5 @@
+Variant,MA rho,HE rho,EX rho,SE rho,HE MAE,EX MAE
+E1L (CNN + lesion head),0.65,0.87,0.90,0.68,11.6,49.6
+"E1Lraw (same, raw RGB)",0.66,0.83,0.90,0.62,11.2,52.3
+"P3 (PRISM, rule head)",0.60,0.82,0.70,0.47,14.7,147.4
+"P2b (PRISM, learned head)",0.57,0.73,0.53,0.57,11.5,126.5

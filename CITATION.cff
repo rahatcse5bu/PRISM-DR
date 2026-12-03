@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "PRISM-DR: code, predictions and analysis scripts"
+type: software
+license: MIT
+repository-code: "https://github.com/rahatcse5bu/PRISM-DR"
+authors:
+  - family-names: Rahat
+    given-names: Md.
+    affiliation: "Department of Computer Science and Engineering, University of Barishal"
+    email: rahat.cse5.bu@gmail.com
+  - family-names: Faisal
+    given-names: Rahat Hossain
+    affiliation: "Department of Computer Science and Engineering, University of Barishal"
+  - family-names: Karim
+    given-names: Khondokar Razinul
+    affiliation: "Department of Computer Science and Engineering, University of Barishal"
+  - family-names: Noor
+    given-names: Md. Mahbub-e-
+    affiliation: "Department of Computer Science and Engineering, University of Barishal"

@@ -1,0 +1,8 @@
+Variant,Input,Renderer,Lesion masks,Grade head / lesion use,Params (M),Inference (ms/img),Train time (h/run)
+E1,Ben Graham,no,no,—,10.3,6.6,0.76
+E1L,Ben Graham,no,yes,aux. head,11.08,6.5,0.91
+E1Lraw,raw RGB,no,yes,aux. head,11.08,6.5,0.62
+P3,raw RGB,no,yes,ICDR rule,22.87,13.8,1.50
+P2b,raw RGB,no,yes,learned,22.87,13.7,1.41
+P1,raw RGB,yes,yes,ICDR rule,22.87,17.4,3.35
+P10,raw RGB,yes,no,ICDR rule,22.87,17.4,2.44
