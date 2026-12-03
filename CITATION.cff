@@ -3,6 +3,7 @@ message: "If you use this code or these results, please cite it as below."
 title: "PRISM-DR: code, predictions and analysis scripts"
 type: software
 license: MIT
+doi: "10.5281/zenodo.24789739"
 repository-code: "https://github.com/rahatcse5bu/PRISM-DR"
 authors:
   - family-names: Rahat

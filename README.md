@@ -1,5 +1,7 @@
 # PRISM-DR
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789739.svg)](https://doi.org/10.5281/zenodo.24789739)
+
 Code, notebooks, per-image predictions and analysis scripts for the paper
 
 > Md. Rahat, Rahat Hossain Faisal, Khondokar Razinul Karim, Md Mahbub E Noor.
@@ -79,7 +81,7 @@ the outputs land in `runs/` in the same format as `results/`. Datasets are not r
 
 ## Citation
 
-See `CITATION.cff`. Please cite the archived release (Zenodo DOI) when one is listed there.
+Archived release: https://doi.org/10.5281/zenodo.24789739. See `CITATION.cff`.
 
 ## Licence
 
