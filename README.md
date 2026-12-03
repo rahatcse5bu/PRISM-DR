@@ -4,7 +4,7 @@
 
 Code, notebooks, per-image predictions and analysis scripts for the paper
 
-> Md. Rahat, Rahat Hossain Faisal, Khondokar Razinul Karim, Md Mahbub E Noor.
+> Md. Rahat, Rahat Hossain Faisal, Khondoker Razinul Karim, Md Mahbub E Noor.
 > *PRISM-DR* (manuscript submitted to Computers in Biology and Medicine).
 > Department of Computer Science and Engineering, University of Barishal.
 
