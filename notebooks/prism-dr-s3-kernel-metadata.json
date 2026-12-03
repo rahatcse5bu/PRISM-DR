@@ -1,0 +1,27 @@
+{
+  "id": "rahatcsebu/prism-dr-s3",
+  "id_no": 146132758,
+  "title": "PRISM-DR s3",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "mariaherrerot/ddrdataset",
+    "aaryapatel98/indian-diabetic-retinopathy-image-dataset",
+    "mariaherrerot/messidor2preprocess"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "aptos2019-blindness-detection"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "code_file": "prism-dr-s3.ipynb"
+}
