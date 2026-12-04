@@ -46,6 +46,10 @@ python analysis/scripts/seed_level_analysis.py --exp1 results/experiment1 --exp2
     --exp3 results/experiment3 --out analysis/data/seed_level.json
 python analysis/scripts/seed_level_table.py analysis/data/seed_level.json analysis/tables/tableS5_seed_level.csv
 
+# Table S6: sensitivity check with training runs resampled as matched seed pairs
+python analysis/scripts/paired_seed_sensitivity.py --exp1 results/experiment1 --exp2 results/experiment2 \
+    --exp3 results/experiment3 --out analysis/data/paired_seed_sensitivity.json
+
 # Tables 1–5, S1, S2 (CSV) and the figures
 python analysis/scripts/make_figures_tables.py
 ```
@@ -64,6 +68,7 @@ and lesion-count summaries read from the run JSON files; `make_figures_tables.py
 | Table 6 | selected rows of `analysis/tables/tableS5_seed_level.csv` | `seed_level_analysis.py` → `seed_level_table.py` |
 | Table S1, S2 | `analysis/tables/tableS1_comparisons_session3.csv`, `tableS2_results_session3.csv` | `compute_statistics.py` (s3) → `make_figures_tables.py` |
 | Table S5 | `analysis/tables/tableS5_seed_level.csv` | `seed_level_analysis.py` → `seed_level_table.py` |
+| Table S6 | `analysis/tables/tableS6_paired_seed_sensitivity.csv` | `paired_seed_sensitivity.py` (runs drawn as matched seed pairs) |
 
 The bootstraps are deterministic: run files are read in sorted order and every resample uses a fixed seed
 (2026 for the image draw; 2027, 2028 and 2029 for the run draws of the pooled, single-experiment and Experiment 3 families).
